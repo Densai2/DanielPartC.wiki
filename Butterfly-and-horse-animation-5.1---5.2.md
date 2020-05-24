@@ -1,4 +1,4 @@
-# Butterfly and horse animation 5.1 - 5.2
+# Butterfly and horse animation screenshots
 ## Butterfly & horse - Launch 
 ![image](https://user-images.githubusercontent.com/61013618/82754490-1edadf00-9dc5-11ea-9bfa-5a19a0f66d31.png)
 ## Butterfly & horse - Start button
